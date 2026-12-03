@@ -5,5 +5,6 @@
     ./supabase.nix
     ./ffmpeg.nix
     ./wf-recorder.nix
+    ./sqlite.nix
   ];
 }

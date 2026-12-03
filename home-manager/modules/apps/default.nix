@@ -9,5 +9,6 @@
     ./onlyoffice
     ./libreoffice
     ./gpu-screen-recorder
+    ./codex
   ];
 }
