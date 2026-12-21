@@ -4,6 +4,8 @@
   inputs = {
     # nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs.url = "github:nixos/nixpkgs/078d69f03934859a181e81ba987c2bb033eebfc5";
+    # Community Nix packaging of OpenAI's Linux desktop app.
+    codex-desktop.url = "github:AlexeyMatskevich/codex-desktop";
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
