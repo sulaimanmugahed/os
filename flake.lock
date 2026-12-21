@@ -1,5 +1,23 @@
 {
   "nodes": {
+    "codex-desktop": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797813234,
+        "narHash": "sha256-jY2UfZusAR7JmSDBlr3SAN42efwmWK79X9Sqjoorzu4=",
+        "owner": "AlexeyMatskevich",
+        "repo": "codex-desktop",
+        "rev": "9efeef3de99ad6ee5c01761b73258968f72305f8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "AlexeyMatskevich",
+        "repo": "codex-desktop",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -22,6 +40,22 @@
     },
     "nixpkgs": {
       "locked": {
+        "lastModified": 1797616968,
+        "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
         "lastModified": 1769089682,
         "narHash": "sha256-9yA/LIuAVQq0lXelrZPjLuLVuZdm03p8tfmHhnDIkms=",
         "owner": "nixos",
@@ -38,8 +72,9 @@
     },
     "root": {
       "inputs": {
+        "codex-desktop": "codex-desktop",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       }
     }
   },
